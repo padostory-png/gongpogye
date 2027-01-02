@@ -1,18 +1,18 @@
 {
  "date": "2026-12-31",
- "score": NaN,
- "zone": "과열",
+ "score": 44.1,
+ "zone": "조정",
  "parts": {
   "sp": {
    "value": -7.08,
-   "ret1y": 6.1,
-   "score": 47.0,
+   "ret1y": 4.6,
+   "score": 45.5,
    "w": 0.3
   },
   "sox": {
    "value": -36.18,
-   "ret1y": 31.9,
-   "score": 33.0,
+   "ret1y": 22.1,
+   "score": 28.1,
    "w": 0.3
   },
   "hy": {
@@ -22,11 +22,11 @@
    "w": 0.25
   },
   "vix": {
-   "value": NaN,
-   "score": NaN,
+   "value": 17.69,
+   "score": 50.1,
    "w": 0.15
   }
  },
- "change": NaN,
- "why": "S&P -0.5, 반도체 +0.4, 스프레드 -0.4"
+ "change": -2.9,
+ "why": "S&P -1.0, 반도체 -1.1, 스프레드 -0.4, VIX -0.4"
 }
